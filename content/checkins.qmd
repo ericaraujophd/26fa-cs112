@@ -363,23 +363,23 @@ A handful of skills are **in scope at every check-in window**, not just their ho
     <tbody>
       <tr>
         <td style="padding:.5rem .8rem;border-bottom:1px solid var(--bs-border-color);white-space:nowrap;"><strong>A3</strong>, Pointers &amp; dynamic memory</td>
-        <td style="padding:.5rem .8rem;border-bottom:1px solid var(--bs-border-color);color:var(--bs-secondary-color);">Memory leaks and dangling pointers are a risk in every data structure implementation.</td>
+        <td style="padding:.5rem .8rem;border-bottom:1px solid var(--bs-border-color);color:var(--bs-secondary-color);">Every data structure from here on allocates memory and has to give it back.</td>
       </tr>
       <tr style="background:var(--bs-secondary-bg);">
         <td style="padding:.5rem .8rem;border-bottom:1px solid var(--bs-border-color);white-space:nowrap;"><strong>A4</strong>, Parameter passing</td>
-        <td style="padding:.5rem .8rem;border-bottom:1px solid var(--bs-border-color);color:var(--bs-secondary-color);">Students revert to pass-by-value under pressure; this habit drifts across the semester.</td>
+        <td style="padding:.5rem .8rem;border-bottom:1px solid var(--bs-border-color);color:var(--bs-secondary-color);">Every function you write has to pass its parameters the right way.</td>
       </tr>
       <tr>
         <td style="padding:.5rem .8rem;border-bottom:1px solid var(--bs-border-color);white-space:nowrap;"><strong>B2</strong>, Constructors &amp; destructors</td>
-        <td style="padding:.5rem .8rem;border-bottom:1px solid var(--bs-border-color);color:var(--bs-secondary-color);">Destructor correctness is easy to omit as classes grow more complex.</td>
+        <td style="padding:.5rem .8rem;border-bottom:1px solid var(--bs-border-color);color:var(--bs-secondary-color);">Every class that allocates memory needs a destructor that frees it.</td>
       </tr>
       <tr style="background:var(--bs-secondary-bg);">
         <td style="padding:.5rem .8rem;border-bottom:1px solid var(--bs-border-color);white-space:nowrap;"><strong>B4</strong>, Deep copy (Rule of Three)</td>
-        <td style="padding:.5rem .8rem;border-bottom:1px solid var(--bs-border-color);color:var(--bs-secondary-color);">Copy constructor oversights resurface in linked lists, trees, and every heap-allocated class.</td>
+        <td style="padding:.5rem .8rem;border-bottom:1px solid var(--bs-border-color);color:var(--bs-secondary-color);">Lists, trees and every class that owns memory need a correct copy.</td>
       </tr>
       <tr>
         <td style="padding:.5rem .8rem;white-space:nowrap;"><strong>D1</strong>, Big-O classification</td>
-        <td style="padding:.5rem .8rem;color:var(--bs-secondary-color);">Should remain sharp as each new data structure is introduced, not a one-time milestone.</td>
+        <td style="padding:.5rem .8rem;color:var(--bs-secondary-color);">Every new data structure comes with the cost of its operations.</td>
       </tr>
     </tbody>
   </table>
