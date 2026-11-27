@@ -5,8 +5,7 @@ subtitle: "CS 112 · Introduction to Data Structures · Fall 2026"
 
 ::: {.callout-note}
 **This website is the syllabus.** There is no separate document. Everything
-required of a Calvin syllabus is either on this page or on one of the pages
-linked from it, and this is the version that is kept current.
+a Calvin syllabus requires is on this page or on a page linked from it.
 :::
 
 ## Course Information
@@ -39,7 +38,7 @@ is given to algorithm analysis (Big-O notation) and object-oriented design in C+
 
 - CS 108 (Introduction to Computing) or equivalent
 - Familiarity with basic programming constructs (variables, loops, conditionals, functions)
-- No prior C++ experience required, we will learn it together
+- No prior C++ experience required
 
 ---
 
@@ -64,13 +63,13 @@ check-ins are on the [Skills and Check-Ins](content/checkins.qmd) page.
 
 ## Course Structure
 
-Each week follows the same rhythm:
+Every week:
 
 - **Monday, Wednesday, Friday**: lecture, SB 382, 12:15–1:20 PM
 - **Tuesday**: lab, SB 372 (Lab A 8:00–9:40 AM, Lab B 10:20 AM–12:00 PM)
 
-There is no separate lab and project split. Each week has **one assignment**,
-which you begin during the Tuesday lab and finish on your own time.
+Each week has **one assignment**. You start it in the Tuesday lab and finish it
+on your own time.
 
 Free drop-in **Study Sessions** for Computer Science & Data 102 run in SB 337 on
 Mondays and Thursdays, 7:00–9:00 PM. Details on the
@@ -80,8 +79,8 @@ Mondays and Thursdays, 7:00–9:00 PM. Details on the
 
 ## Everything else, and where it lives
 
-This page carries what is specific to the course as a whole. The details live on
-the pages below, which are the authoritative versions.
+The details are on the pages below. Where they differ from this page, they are
+right.
 
 | Topic | Where |
 |---|---|
@@ -118,8 +117,8 @@ available supports and accommodations.
 
 **No AI use is permitted in CS112.** Every piece of work you submit must be
 written by you, without assistance from ChatGPT, Copilot, Claude, or any similar
-tool. The reasoning, the consequences, and the instructor's own use of AI are set
-out in full on the [Academic Honesty](policies/honesty.qmd) page.
+tool. The [Academic Honesty](policies/honesty.qmd) page explains why, what happens
+if you use AI, and how the instructor uses it.
 
 ---
 

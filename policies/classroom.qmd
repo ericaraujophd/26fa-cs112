@@ -53,7 +53,7 @@ page, and questions go to
 
 ## Library and Research Help
 
-Most of what you need for this course is on this website or in the C++ documentation. But when you do need to find something (a reference, a paper, background for a reflection question), the library is there, and asking a librarian is faster than searching alone.
+If you need a reference, a paper or background for a reflection question, a librarian can help you find it.
 
 **Katherine Swart Van Hof** is the Computer Science department's librarian at Hekman Library.
 

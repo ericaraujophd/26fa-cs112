@@ -2,10 +2,10 @@
 title: "Skills & Check-Ins"
 ---
 
-There are **no traditional tests** in CS 112. Instead, your grade reflects whether you can *demonstrate* the course skills in person, through three individual check-in appointments with the instructor, backed by the assignments you complete along the way.
+There are **no exams** in CS 112. You show the course skills in person, at three check-in appointments with the instructor, and the assignments are where you practice them.
 
 ::: {.callout-note}
-**The short version:** Do your assignments, they are how you learn, and your completion percentage affects your final grade. Then come in for each **check-in**: a 20-minute appointment where you fix and write code on your own laptop for 12 minutes, then talk it through with the instructor for 8. Every student books one appointment per window, three across the semester.
+**In short:** do the assignments, since your completion percentage is part of your grade. Then come in for each **check-in**, a 20-minute appointment where you fix and write code on your own laptop for 12 minutes, then talk it through with the instructor for 8. Every student books one appointment per window, three across the semester.
 :::
 
 ---
@@ -46,9 +46,9 @@ Each of the three windows earns one of three marks:
 </div>
 ```
 
-Every window starts at N and moves up when you demonstrate understanding at its check-in. A mark can also move *down*, if a later session shows that a persistent skill from an earlier window is no longer solid, that window can return to D. The instructor will tell you and follow up; the Final Window is there to put it right.
+Every window starts at N and moves up when you show understanding at its check-in. A mark can also move *down*. If a later check-in shows that a persistent skill from an earlier window is no longer solid, that window can return to D. The instructor will tell you, and the Final Window can raise it again.
 
-Both N and D can be improved later, so an early stumble is not permanent.
+Both N and D can be improved later.
 
 ---
 
@@ -103,9 +103,8 @@ A single question may touch more than one skill, and often will. Removing a node
 You book **one 20-minute appointment per window** (25 minutes in Window 1), three across the semester, plus the Final Window. Each appointment covers every cluster in that window.
 
 ::: {.callout-important}
-**Book early, earlier than you think.** The windows are not deadlines, but the
-instructor's calendar is real, and this semester it is unusually tight right
-after each window's reference date:
+**Book early.** The instructor's calendar is tight right after each window's
+reference date:
 
 - **Window 1 (ref. Oct 23)**, booking **closes on Dec 1**, a week before the
   other windows, so that the last week of classes is left for Windows 2 and 3.
@@ -117,14 +116,14 @@ after each window's reference date:
   with anyone who slipped out of Window 2.
 
 Windows 2 and 3 close on **Dec 9**, the last day of classes, and Window 1 closes
-on **Dec 1**. If everyone waits for the last week, there will not be enough
-slots for everyone.
+on **Dec 1**. There are not enough slots for everyone in the last
+week.
 :::
 
 ## How to Book {#how-to-book}
 
 **Windows 1, 2 and 3 are open.** Bookings go through the instructor's calendar, so every
-time the page offers is a time he is actually free. Pick one that does not
+time the page offers is a time he is free. Pick one that does not
 collide with your own classes.
 
 <!-- CHECKIN:START -->
@@ -206,7 +205,7 @@ collide with your own classes.
 **If you cannot make your appointment, cancel it at least one hour before it
 starts**, from your booking confirmation email or by emailing the instructor,
 and book another time. If you do not show up, or cancel later than that, that
-appointment counts as your attempt at that window: it is marked N, and you
+appointment counts as your attempt at that window. It is marked N, and you
 cannot book a second regular appointment for that window. The Final Window
 is still open to you. See
 [Missing a Check-In](../policies/grading.qmd#missing-a-check-in).
@@ -338,7 +337,7 @@ is still open to you. See
 
 ## Every Student Does Every Check-In
 
-Check-ins are **not optional and not selective**. Every student books an appointment in every window, three across the semester. Completing the assignments is the preparation that makes the check-in go well. The check-in is where mastery is confirmed.
+Every student books an appointment in every window, three across the semester. The assignments are the preparation.
 
 Book each appointment when you feel ready, ideally after you have completed the assignments for that window's clusters. You do not have to wait for the window's reference date. You also should not wait until the last week of the window.
 
@@ -346,7 +345,7 @@ Book each appointment when you feel ready, ideally after you have completed the 
 
 ## Persistent Skills
 
-A handful of skills are **in scope at every check-in window**, not just their home cluster. These are foundational habits that need to remain sharp as the course grows more complex.
+These skills can come up **at any later check-in window**, not only in their own cluster.
 
 ```{=html}
 <div class="flush-table" style="margin:1rem 0;border:1px solid var(--bs-border-color);border-radius:.5rem;overflow:hidden;font-size:.875rem;">
@@ -386,7 +385,7 @@ A handful of skills are **in scope at every check-in window**, not just their ho
 </div>
 ```
 
-A persistent skill appearing at a later window can be upgraded (N → M or D → M) or downgraded if regression is observed (M → D).
+A persistent skill appearing at a later window can be upgraded (N → M or D → M) or downgraded if the skill is no longer solid (M → D).
 
 ---
 
@@ -399,26 +398,25 @@ A persistent skill appearing at a later window can be upgraded (N → M or D →
 | Skill not demonstrated | Skill stays **N** (Not yet) |
 | A prior **M** cannot be demonstrated | Skill → **D**; instructor follows up |
 
-If you genuinely engaged with the work but had a rough day, the instructor will schedule a follow-up. The goal is an honest picture of what you know.
+If you did the work but had a bad day, the instructor will schedule a follow-up.
 
 ---
 
 ## Assignments and Your Grade
 
-Assignments are **not graded for points**. Their role is twofold:
+Assignments are **not graded for points**. They are where you practice the skills the check-ins assess. A student who skips the linked list assignment meets linked lists for the first time at Window 2, with the clock running.
 
-- **Practice.** Doing the assignments is how you build the skills the check-in confirms. A student who skips the linked list assignment will meet linked lists for the first time at Window 2, with the clock running.
-- **Completion threshold.** Completing a sufficient percentage of assignments is required to earn a given letter grade range. Strong check-in results alone are not enough, consistent engagement with the coursework matters. The specific thresholds are on the [Grading](../policies/grading.html) page.
+Your assignment completion percentage is also part of the grade table, so strong check-ins alone are not enough. The thresholds are on the [Grading](../policies/grading.html) page.
 
 ---
 
 ## All 33 Skills
 
-This is the complete list, every skill in the course, which cluster it belongs to, which check-in window assesses it, and which assignments build it. Nothing is assessed that is not on this page.
+Every skill in the course, its cluster, the window that assesses it, and the assignments where you practice it. Check-in questions come only from this list.
 
 At each appointment the instructor draws **one question per cluster** in that window.
 
-Skills marked **†** are *persistent*, once taught, they can resurface in any later window, because they are habits the whole course depends on.
+Skills marked **†** are *persistent*. Once taught, they can come up at any later window.
 
 ```{=html}
 <style>
@@ -532,10 +530,10 @@ Skills marked **†** are *persistent*, once taught, they can resurface in any l
 </div>
 ```
 
-The codes on the right of each row show where that skill is built, an assignment, or class time where it is coded together. They are your preparation. Come to a check-in when you have done the work behind that window's clusters and feel ready; there is no minimum number of assignments to unlock a booking.
+The codes on the right of each row are the assignments where you practice that skill (or the class where we code it together). Book a check-in when you have done that work for the window's clusters. There is no minimum number of assignments before you can book.
 
 ---
 
 ::: {.callout-tip}
-**How to prepare:** do the assignments with genuine understanding, not just until the tests go green. Every question is drawn from the territory those assignments cover, so a student who worked through them honestly has already seen the ideas, just not the exact question. There is nothing to memorize and no trick waiting for you.
+**Preparing:** work through the assignments until you can explain why your code works. Passing the tests is not enough. The check-in questions use the same ideas as the assignments, in questions you have not seen.
 :::
