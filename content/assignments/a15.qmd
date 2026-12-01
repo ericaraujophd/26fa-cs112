@@ -1,21 +1,22 @@
 ---
 title: "Assignment 15: Faster Genome Scanning"
-subtitle: "Week 14 · Tuesday Dec 8 lab"
+subtitle: "Week 13 · Tuesday Dec 1 and Dec 8 labs"
 ---
 
 ```{=html}
-<a class="lab-open-btn" href="../../slides/lab-opening-w14.html?fs=1"
+<a class="lab-open-btn" href="../../slides/lab-opening-w13.html?fs=1"
    target="_blank" rel="noopener">
   <span class="lab-open-ico">&#9654;</span>
-  Lab opening &middot; Week 14
+  Lab opening &middot; Week 13
   <span class="lab-open-sub">full screen</span>
 </a>
 ```
 
 ::: {.callout-note}
-**This is Joel Adams' lab, and his page has the instructions.** Do it in the
-lab on **Tuesday Dec 8**. It follows Friday's and Monday's classes on
-parallelism and OpenMP.
+**This is Joel Adams' lab, and his page has the instructions.** Start it in
+the lab on **Tuesday Dec 1** with Part I, which makes the sequential program
+faster. Part II uses threads and OpenMP, which come in class on Friday Dec 4
+and Monday Dec 7, so do Part II in the lab on **Tuesday Dec 8**.
 :::
 
 ## Objectives

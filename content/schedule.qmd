@@ -877,7 +877,7 @@ learning objectives are there too, folded away until you want them.
         <div class="res-val"><span class="res-tbd">being written</span></div>
       </div>
       <div class="alert alert-warning py-1 px-2 mb-3" style="font-size:0.85rem;">
-        ⚠️ Mon Nov 30: AVL trees. Tue Dec 1: no new lab, a catch-up lab for a14 and check-in preparation. Wed Dec 2: the STL set and map. These are the two classes missed on Nov 20 and Nov 23. Fri Dec 4: parallelism, the basic concepts.
+        ⚠️ Mon Nov 30: AVL trees. Tue Dec 1: a15 starts in lab with Part I, and there is time to catch up on a14. Wed Dec 2: the STL set and map. These are the two classes missed on Nov 20 and Nov 23. Fri Dec 4: parallelism, the basic concepts.
       </div>
       <details class="slo-details">
         <summary class="slo-summary">Learning objectives <span class="slo-count">4</span></summary>
@@ -931,7 +931,7 @@ learning objectives are there too, folded away until you want them.
         <div class="res-val"><span class="res-tbd">being written</span></div>
       </div>
       <div class="alert alert-warning py-1 px-2 mb-3" style="font-size:0.85rem;">
-        ⚠️ Mon Dec 7: OpenMP. Tue Dec 8: a15 starts in lab. Wed Dec 9: parallel experiments, and a recap of the course.
+        ⚠️ Mon Dec 7: OpenMP. Tue Dec 8: a15, Part II, in lab. Wed Dec 9: parallel experiments, and a recap of the course.
       </div>
       <details class="slo-details">
         <summary class="slo-summary">Learning objectives <span class="slo-count">2</span></summary>

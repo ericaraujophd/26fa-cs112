@@ -29,7 +29,7 @@ lectures:
     title: "AVL trees (moved from Nov 23)"
   - date: 2026-12-01
     day: Tue
-    title: "Lab: no new lab. Catch up on a14 and prepare for your check-ins"
+    title: "Lab: a15 starts with Part I (sequential). Also time to catch up on a14"
   - date: 2026-12-02
     day: Wed
     title: "The STL set and map (moved from Nov 20)"
@@ -43,7 +43,7 @@ lectures:
     title: "OpenMP: #pragma omp parallel and parallel for"
   - date: 2026-12-08
     day: Tue
-    title: "Lab: a15 starts"
+    title: "Lab: a15, Part II (OpenMP)"
   - date: 2026-12-09
     day: Wed
     title: "Parallel experiments, and course recap"
