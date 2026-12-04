@@ -133,6 +133,17 @@ C++ syntax, this is written for that situation.
 
 ---
 
+## Watch an AVL tree rebalance
+
+[**AVL tree visualization**](https://www.cs.usfca.edu/~galles/visualization/AVLtree.html),
+University of San Francisco
+
+Type a value and press Insert, and it animates the insert, each rotation and
+the heights changing on the way back up. Pause it and step forward or back.
+Try 10 to 70 in order and compare it with the Sorted Input slides in week 12.
+
+---
+
 ## Practice the syntax: MineCode
 
 [**mine-code-one.vercel.app**](https://mine-code-one.vercel.app)
