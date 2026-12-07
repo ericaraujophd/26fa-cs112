@@ -928,7 +928,7 @@ learning objectives are there too, folded away until you want them.
         <div class="res-val"><span class="res-tbd">to be announced</span></div>
 
         <div class="res-label">🖥️ Slides</div>
-        <div class="res-val"><span class="res-tbd">being written</span></div>
+        <div class="res-val"><a href="../slides/week14.html?fs=1" target="_blank" rel="noopener">view online</a><span class="res-sep">·</span><a href="../slides/week14.pdf">PDF</a><span class="res-sep">·</span><a href="../slides/week14-bw.pdf">print version</a></div>
       </div>
       <div class="alert alert-warning py-1 px-2 mb-3" style="font-size:0.85rem;">
         ⚠️ Mon Dec 7: OpenMP. Tue Dec 8: a15, Part II, in lab. Wed Dec 9: parallel experiments, and a recap of the course.
